@@ -13,7 +13,7 @@ from langgraph.checkpoint.memory import MemorySaver
 load_dotenv()
 
 # make llm model
-llm = ChatGroq(model = "qwen/qwen3.8-27b")
+llm = ChatGroq(model = "qwen/qwen3.8-27b", temperature = 0.7, max_tokens=500)
 
 # create State
 class ChatState(TypedDict):
@@ -48,19 +48,7 @@ graph.add_edge('chat_node', END)
 chatbot = graph.compile(checkpointer=checkpointer)
 
 
-checkpointer = MemorySaver()
-# Define graph 
-graph = StateGraph(ChatState)
 
-# add node
-graph.add_node('chat_node',chat_node)
-
-# add edges
-graph.add_edge(START, 'chat_node')
-graph.add_edge('chat_node', END)
-
-# compile the graph
-chatbot = graph.compile(checkpointer=checkpointer)
 
 
 
