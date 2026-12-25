@@ -636,8 +636,8 @@ Indian Institute of Technology (IIT) Kharagpur
 **Areas of Interest:**  
 Artificial Intelligence | Machine Learning | Data Science | Generative AI | LLMs | RAG | Agentic AI
 
-- GitHub: [Your GitHub Profile](https://github.com/USERNAME)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
+- GitHub: [Your GitHub Profile](https://github.com/su1sh2il)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/sushil-kumar-66765b421/)
 
 ---
 
