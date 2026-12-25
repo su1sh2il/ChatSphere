@@ -16,6 +16,13 @@
 </p>
 
 ---
+<p align="center">
+  <a href="https://chatsphere-dcgiu6ptfevkxzcnmsn2xo.streamlit.app/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Open_ChatSphere-brightgreen?style=for-the-badge" alt="Live Demo">
+  </a>
+</p>
+
+---
 
 ## 🚀 Overview
 
