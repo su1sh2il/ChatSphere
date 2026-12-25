@@ -25,7 +25,7 @@ from langchain_openrouter import ChatOpenRouter
 
 load_dotenv()
 
-os.environ["HF_HUB_OFFLINE"] = "1"
+# os.environ["HF_HUB_OFFLINE"] = "1"
 
 # -------------------
 # 1. LLM + embeddings
